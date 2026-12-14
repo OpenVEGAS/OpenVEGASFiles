@@ -1,0 +1,79 @@
+# imported by tved from PanCropTimeCodeDunajFlipSpherizePixelateAndFilmEffects.veg
+# edit freely; `tved check` validates, `tved frame FILE TIME out.png` previews a frame
+size 640x360
+fps 29.97
+rate 44100
+pitch rubberband
+length 15.415400
+
+media 96_raw_version_56cd8830 "/home/beebo/tved/96_raw_version.56cd8830.mp4"
+
+# video (higher track = drawn on top)
+video 1 0.000000 0.467133 96_raw_version_56cd8830 in=0.000000
+video 1 0.467133 0.467133 96_raw_version_56cd8830 in=0.000000 src=640x360 win=320.0000,180.0000,640.0000,360.0000,0.0000 flip=h
+video 1 0.934267 0.467133 96_raw_version_56cd8830 in=0.000000 src=640x360 win=320.0000,180.0000,640.0000,360.0000,0.0000 flip=v
+video 1 1.401400 0.467133 96_raw_version_56cd8830 in=0.000000 src=640x360 win=320.0000,180.0000,640.0000,360.0000,0.0000 flip=hv
+video 1 1.868533 0.467133 96_raw_version_56cd8830 in=0.000000 fx="timecode:10,2,2,1,1"
+video 1 2.335667 0.467133 96_raw_version_56cd8830 in=0.000000 fx="timecode:10,2,2,1,1"
+video 1 2.802800 0.467133 96_raw_version_56cd8830 in=0.000000 fx="timecode:10,2,2,0.75,0.75"
+video 1 3.269933 0.467133 96_raw_version_56cd8830 in=0.000000 fx="timecode:9,2,2,1,1"
+video 1 3.737067 0.467133 96_raw_version_56cd8830 in=0.000000 fx="timecode:6,2,2,1,1"
+video 1 4.204200 0.467133 96_raw_version_56cd8830 in=0.000000 fx="timecode:7,2,2,1,1"
+video 1 4.671333 0.467133 96_raw_version_56cd8830 in=0.000000 fx="timecode:1,2,2,1,1"
+video 1 5.138466 0.467133 96_raw_version_56cd8830 in=0.000000 fx="timecode:3,2,2,1,1"
+video 1 5.605600 0.467133 96_raw_version_56cd8830 in=0.000000 fx="timecode:2,2,2,1,1"
+video 1 6.072733 0.467133 96_raw_version_56cd8830 in=0.000000 fx="flip:1"
+video 1 6.539867 0.467133 96_raw_version_56cd8830 in=0.000000 fx="flip:2"
+video 1 7.007000 0.467133 96_raw_version_56cd8830 in=0.000000 fx="flip:3"
+video 1 7.474133 0.467133 96_raw_version_56cd8830 in=0.000000 fx="spherize:1,0.5,0.5,1,1"
+video 1 7.941267 0.467133 96_raw_version_56cd8830 in=0.000000 fx="spherize:1,0.5,0.5,1,1"
+video 1 8.408400 0.467133 96_raw_version_56cd8830 in=0.000000 fx="spherize:0.5,0.5,0.5,1,1"
+video 1 8.875533 0.467133 96_raw_version_56cd8830 in=0.000000 fx="spherize:-1,0.5,0.5,1,1"
+video 1 9.342667 0.467133 96_raw_version_56cd8830 in=0.000000 fx="spherize:-0.5,0.5,0.5,1,1"
+video 1 9.809800 0.467133 96_raw_version_56cd8830 in=0.000000 fx="spherize:-0.5,0.5,0.5,0.5,0.5"
+video 1 10.276933 0.467133 96_raw_version_56cd8830 in=0.000000 fx="spherize:-1,0.5,0.5,0.5,0.5"
+video 1 10.744067 0.467133 96_raw_version_56cd8830 in=0.000000
+video 1 11.211200 0.467133 96_raw_version_56cd8830 in=0.000000 fx="vpixelate:2,2"
+video 1 11.678333 0.467133 96_raw_version_56cd8830 in=0.000000 fx="vpixelate:2,2"
+video 1 12.145466 0.467133 96_raw_version_56cd8830 in=0.000000 fx="vpixelate:4,4"
+video 1 12.612600 0.467133 96_raw_version_56cd8830 in=0.000000 fx="vpixelate:2,1"
+video 1 13.079733 0.467133 96_raw_version_56cd8830 in=0.000000 fx="vpixelate:1,2"
+video 1 13.546867 0.467133 96_raw_version_56cd8830 in=0.000000 fx="film:0"
+video 1 14.014000 0.467133 96_raw_version_56cd8830 in=0.000000 fx="film:1"
+video 1 14.481133 0.467133 96_raw_version_56cd8830 in=0.000000 fx="film:2"
+video 1 14.948267 0.467133 96_raw_version_56cd8830 in=0.000000 fx="film:3"
+
+# audio
+audio 2 0.000000 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 0.467133 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 0.934267 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 1.401400 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 1.868533 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 2.335667 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 2.802800 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 3.269933 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 3.737067 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 4.204200 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 4.671333 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 5.138466 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 5.605600 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 6.072733 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 6.539867 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 7.007000 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 7.474133 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 7.941267 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 8.408400 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 8.875533 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 9.342667 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 9.809800 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 10.276933 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 10.744067 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 11.211200 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 11.678333 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 12.145466 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 12.612600 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 13.079733 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 13.546867 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 14.014000 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 14.481133 0.467133 96_raw_version_56cd8830 in=0.000000
+audio 2 14.948267 0.467133 96_raw_version_56cd8830 in=0.000000
